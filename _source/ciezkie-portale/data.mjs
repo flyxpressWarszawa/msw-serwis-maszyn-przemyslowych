@@ -9,7 +9,7 @@ const split = s => s.trim().split('\n').map(line => {
 
 export const portals = [
   {
-    slug: 'palownice-kafary', name: 'MSW Palownice & Kafary', short: 'Palownice i kafary',
+    slug: 'palownice-kafary', name: 'MSW Palownice & Kafary', short: 'Palownice i kafary', genitive: 'palownic i kafarów',
     eyebrow: 'GEOTECHNIKA / SERWIS MOBILNY', accent: '#e64535',
     subtitle: 'Diagnostyka układów sterowania, elektryki i hydrauliki maszyn fundamentowych',
     intro: 'Przestój palownicy zatrzymuje kolejny etap budowy. Przyjmujemy zgłoszenia dotyczące usterek układu elektrycznego, automatyki, czujników, napędów i hydrauliki maszyn do fundamentowania. Ocenę zakresu i możliwości dojazdu ustalamy po identyfikacji modelu, wyposażenia oraz warunków na placu budowy.',
@@ -55,7 +55,7 @@ Odbiór po naprawie palownicy|Maszyna wraca do pracy po usunięciu usterki|Test 
 `)
   },
   {
-    slug: 'otaczarki-asfaltowe', name: 'MSW Otaczarki & Automatyka', short: 'Otaczarki asfaltowe',
+    slug: 'otaczarki-asfaltowe', name: 'MSW Otaczarki & Automatyka', short: 'Otaczarki asfaltowe', genitive: 'otaczarek asfaltowych',
     eyebrow: 'WYTWÓRNIE MAS / SERWIS MOBILNY', accent: '#eb5338',
     subtitle: 'Sterowanie wytwórnią, dozowanie, palniki, czujniki i instalacje elektryczne',
     intro: 'Awaria otaczarki oznacza utratę ciągłości produkcji. Przyjmujemy zgłoszenia diagnostyki i naprawy automatyki, elektryki, napędów, czujników oraz układów dozowania wytwórni mieszanek. Zakres pracy i dostępność specjalisty potwierdzamy po danych obiektu, sterownika oraz zasadach dostępu do instalacji.',
@@ -100,7 +100,7 @@ Kontrola po naprawie automatyki|Wytwórnia wraca do cyklu produkcyjnego|Alarmy, 
 `)
   },
   {
-    slug: 'kruszarki-mobilne', name: 'MSW Kruszarki Mobilne', short: 'Kruszarki mobilne',
+    slug: 'kruszarki-mobilne', name: 'MSW Kruszarki Mobilne', short: 'Kruszarki mobilne', genitive: 'kruszarek mobilnych',
     eyebrow: 'KRUSZYWO / SERWIS MOBILNY', accent: '#e84c3c',
     subtitle: 'Diagnostyka napędów, sterowników, hydrauliki i linii przesiewania',
     intro: 'Kruszarka mobilna pracuje w pyle, wibracjach i wysokim obciążeniu. Przyjmujemy zgłoszenia awarii sterowania, elektryki, czujników, hydrauliki oraz napędów przenośników i podajników. Po rozpoznaniu modelu, objawów oraz warunków na terenie zakładu potwierdzamy sposób diagnostyki i dostępność.',

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://flyxpresswarszawa.github.io/msw-serwis-maszyn-przemyslowych/sitemap.xml
